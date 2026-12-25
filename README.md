@@ -1,5 +1,7 @@
 # Member Catalog Monorepo
 
+***NOTE THIS REPO IS NO LONGER MAINTAINED BY ME***
+
 Welcome to the **Member Catalog** monorepo repository. This workspace consolidates our web applications and services into a unified structure.
 
 ---
